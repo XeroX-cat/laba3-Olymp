@@ -23,7 +23,7 @@ public class GoldenHalls {
     }
 
     public Throne getZevsThrone() {
-        return GeraThrone;
+        return ZevsThrone;
     }
 
     public void setStatus(HallStatus status) {
