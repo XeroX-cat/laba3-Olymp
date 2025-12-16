@@ -73,6 +73,7 @@ public class Main {
             Apollon.move(Location.OLYMP, olymp);
             Gera.act();
             Zevs.leaveThrone(GoldenHalls.getZevsThrone());
+            GoldenHalls.startFeast(GoldenHalls.getGeraThrone(), GoldenHalls.getZevsThrone());
         } catch (EmploymentThroneException e1) {
             System.out.println(e1.getMessage());
         } catch (FreedomThroneException e2) {
@@ -87,6 +88,8 @@ public class Main {
             System.out.println(e6.getMessage());
         } catch (NoErrandException e7) {
             System.out.println(e7.getMessage());
+        } catch (ImpossibilityFeastException e8) {
+            System.out.println(e8.getMessage());
         }
     }
 }
